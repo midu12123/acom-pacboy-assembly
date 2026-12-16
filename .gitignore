@@ -1,0 +1,4 @@
+.DS_Store
+# game media (not included)
+circuit/*.jpg
+circuit/*.wav
