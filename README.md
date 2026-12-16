@@ -41,16 +41,16 @@ FANTASMAS_COLORIDOS  EQU 1   ; coloured or green ghosts
 
 ```
 src/grupo06.asm          Assembly code (final version)
-circuito/projeto06.cir   Circuit for the SEPE simulator
-versao-intermedia/       Intermediate submission
+circuit/projeto06.cir    Circuit for the SEPE simulator
+intermediate-version/    Intermediate submission
 ```
 
 ## How to run
 
-1. Open `circuito/projeto06.cir` in the SEPE simulator.
+1. Open `circuit/projeto06.cir` in the SEPE simulator.
 2. Load `src/grupo06.asm` into the PEPE and start the simulation.
 
-The game's background images and sounds are **not included** in this repository, because they use the original Pac-Man artwork and sounds, which are copyrighted. The game still works, without backgrounds or sound. To add them, put `.jpg` images and `.wav` sounds in `circuito/` with the names the circuit expects (`mc_pic0_menu.jpg`, `mc_snd1_chomp.wav`, etc.).
+The game's background images and sounds are **not included** in this repository, because they use the original Pac-Man artwork and sounds, which are copyrighted. The game still works, without backgrounds or sound. To add them, put `.jpg` images and `.wav` sounds in `circuit/` with the names the circuit expects (`mc_pic0_menu.jpg`, `mc_snd1_chomp.wav`, etc.).
 
 ## Team
 
