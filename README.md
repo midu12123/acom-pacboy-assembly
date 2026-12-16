@@ -1,57 +1,57 @@
-# PacBoy: um jogo em Assembly PEPE-16
+# PacBoy: a game in PEPE-16 assembly
 
-Projeto da unidade curricular **Arquitetura de Computadores** da Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico (Taguspark), em 2023/2024. Projeto de grupo.
+Project for the **Computer Architecture** course of the BSc in Electronics Engineering at Instituto Superior Técnico (IST, Taguspark), 2023/2024. Group project.
 
-Jogo ao estilo Pac-Man escrito de raiz em **assembly do processador PEPE-16**. Corre no simulador **SEPE** (Simulador Especial Para Ensino), com ecrã de pixels, teclado hexadecimal, displays de 7 segmentos e som. São cerca de 2000 linhas de código.
+A Pac-Man style game written from scratch in **assembly for the PEPE-16 processor**. It runs on the **SEPE** simulator, with a pixel screen, hexadecimal keypad, 7-segment displays and sound. About 2,000 lines of code.
 
-## Funcionalidades
+## Features
 
-- O PacBoy move-se em 8 direções e anima a boca, ficando sempre virado para onde se desloca
-- Até 4 fantasmas que perseguem o PacBoy, com movimento opcionalmente aleatório
-- Rebuçados que é preciso comer por completo (pixel a pixel) para ganhar
-- Deteção de colisões entre PacBoy, fantasmas, paredes e rebuçados, feita com leitura direta do ecrã
-- Túneis laterais que permitem atravessar de um lado do ecrã para o outro (opcional)
-- Tempo de jogo mostrado nos displays de 7 segmentos
-- Ecrãs de menu, pausa, vitória e game over, com efeitos sonoros
-- Tudo é gerido por **interrupções**: os 4 relógios disponíveis controlam os fantasmas, o tempo de jogo, as explosões e o movimento do PacBoy, por isso o jogo corre sem atrasos
+- PacBoy moves in 8 directions with an animated mouth, always facing the way it moves
+- Up to 4 ghosts that chase PacBoy, with optional random movement
+- Candies that must be eaten completely (pixel by pixel) to win
+- Collision detection between PacBoy, ghosts, walls and candies, done by reading the screen directly
+- Optional side tunnels to cross from one side of the screen to the other
+- Game time shown on the 7-segment displays
+- Menu, pause, win and game-over screens, with sound effects
+- Everything is driven by **interrupts**: the 4 available clocks control the ghosts, the game time, the explosions and PacBoy's movement, so the game runs without delays
 
-## Controlos
+## Controls
 
-| Tecla | Ação |
+| Key | Action |
 |---|---|
-| `C` | Iniciar o jogo (no menu) |
-| `D` | Pausar / continuar |
-| `E` | Voltar ao menu |
-| `1` `9` `4` `6` | Cima, baixo, esquerda, direita |
-| `0` `2` `8` `A` | Diagonais |
+| `C` | Start the game (from the menu) |
+| `D` | Pause / resume |
+| `E` | Back to the menu |
+| `1` `9` `4` `6` | Up, down, left, right |
+| `0` `2` `8` `A` | Diagonals |
 
-## Configuração
+## Configuration
 
-No início de [`src/grupo06.asm`](src/grupo06.asm) há constantes que alteram o jogo:
+Constants at the start of [`src/grupo06.asm`](src/grupo06.asm) change the game:
 
 ```asm
-NUM_MAX_GHOST        EQU 4   ; número de fantasmas (0 a 4)
-PACMAN_TELEPORTA     EQU 1   ; túneis laterais ativos
-PACMAN_CHEWS         EQU 1   ; som ao mastigar
-RANDOMINA_MOVIMENTO  EQU 0   ; movimento dos fantasmas parcialmente aleatório
-FANTASMAS_COLORIDOS  EQU 1   ; fantasmas coloridos ou verdes
+NUM_MAX_GHOST        EQU 4   ; number of ghosts (0 to 4)
+PACMAN_TELEPORTA     EQU 1   ; side tunnels on
+PACMAN_CHEWS         EQU 1   ; chewing sound
+RANDOMINA_MOVIMENTO  EQU 0   ; partly random ghost movement
+FANTASMAS_COLORIDOS  EQU 1   ; coloured or green ghosts
 ```
 
-## Estrutura
+## Structure
 
 ```
-src/grupo06.asm          Código assembly (versão final)
-circuito/projeto06.cir   Circuito para o simulador SEPE
-versao-intermedia/       Entrega intermédia
+src/grupo06.asm          Assembly code (final version)
+circuito/projeto06.cir   Circuit for the SEPE simulator
+versao-intermedia/       Intermediate submission
 ```
 
-## Como correr
+## How to run
 
-1. Abre `circuito/projeto06.cir` no simulador SEPE.
-2. Carrega `src/grupo06.asm` no PEPE e inicia a simulação.
+1. Open `circuito/projeto06.cir` in the SEPE simulator.
+2. Load `src/grupo06.asm` into the PEPE and start the simulation.
 
-As imagens de fundo e os sons do jogo **não estão incluídos** neste repositório, porque usam arte e sons originais do Pac-Man, que têm direitos de autor. O jogo funciona na mesma, mas sem cenários nem som. Para os ter, junta à pasta `circuito/` imagens `.jpg` e sons `.wav` com os nomes que o circuito espera (`mc_pic0_menu.jpg`, `mc_snd1_chomp.wav`, etc.).
+The game's background images and sounds are **not included** in this repository, because they use the original Pac-Man artwork and sounds, which are copyrighted. The game still works, without backgrounds or sound. To add them, put `.jpg` images and `.wav` sounds in `circuito/` with the names the circuit expects (`mc_pic0_menu.jpg`, `mc_snd1_chomp.wav`, etc.).
 
-## Equipa
+## Team
 
-Projeto de grupo, desenvolvido por três alunos.
+Group project, developed by three students.
