@@ -1,6 +1,6 @@
 # PacBoy: um jogo em Assembly PEPE-16
 
-Projeto da unidade curricular **Arquitetura de Computadores** (Instituto Superior Técnico, Taguspark, 2023/2024). Projeto de grupo.
+Projeto da unidade curricular **Arquitetura de Computadores** da Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico (Taguspark), em 2023/2024. Projeto de grupo.
 
 Jogo ao estilo Pac-Man escrito de raiz em **assembly do processador PEPE-16**. Corre no simulador **SEPE** (Simulador Especial Para Ensino), com ecrã de pixels, teclado hexadecimal, displays de 7 segmentos e som. São cerca de 2000 linhas de código.
 
